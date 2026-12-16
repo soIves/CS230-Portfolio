@@ -33,4 +33,4 @@ Starting with a design document gave me a clearer process to follow. In future p
 
 The completed Gaming Room software design document is included in this repository:
 
-- [CS 230 Project Three Software Design Document](CS230_Project_Three_Software_Design_Document_Dalton_Watson.docx)
+- [Draw It or Lose It Software Design Document](Draw_It_or_Lose_It_Software_Design_Document.md)
